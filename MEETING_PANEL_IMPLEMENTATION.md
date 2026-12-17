@@ -2,7 +2,11 @@
 
 ## Repository analysis
 
+<<<<<<< HEAD
 - The application is a Flask 3 and Flask-SQLAlchemy system in `backend-app/`. Routes are registered from `backend-app/app/routes/`, permissions are enforced by `permission_for()` and `ROLE_ACCESS`, and most interfaces render server-generated HTML through the shared page helper.
+=======
+- The application is a Flask 3 and Flask-SQLAlchemy system. Routes are registered from `app/routes/`, permissions are enforced by `permission_for()` and `ROLE_ACCESS`, and most interfaces render server-generated HTML through the shared page helper.
+>>>>>>> febc161c2a99df987ac25250d3739c2c711148b6
 - `Appointment` already stores front-office visits and parent meeting requests. It will remain compatible and continue to back `/appointments` and existing reports.
 - The `User.parent_id` relationship represents one parent per student. A separate verified guardian relation is required for multiple guardians; legacy `parent_id` links will remain valid.
 - `MessageConversation` and `MessageParticipant` provide the existing private messaging foundation. Meeting communication will link to that system and retain its access checks.
@@ -16,7 +20,11 @@ Implemented the meeting workspace and the supporting workflows in this repositor
 - Added linked private meeting conversations with participant access checks and audit coverage when participants are added or withdrawn.
 - Added authenticated, session-based JSON endpoints with CSRF checks, role and record scope, pagination, and write limits. The endpoint matrix is in `docs/meetings-api.md`.
 - Added Flask CLI jobs `send-meeting-reminders` and `process-meeting-actions`, plus deployment and schema notes in `docs/`.
+<<<<<<< HEAD
 - Added focused tests in `backend-app/tests/test_meetings.py` for roles, privacy, workflows, migration behavior, API protections, exports, and notifications.
+=======
+- Added focused tests in `tests/test_meetings.py` for roles, privacy, workflows, migration behavior, API protections, exports, and notifications.
+>>>>>>> febc161c2a99df987ac25250d3739c2c711148b6
 
 ## Verification status
 

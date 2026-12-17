@@ -6,5 +6,8 @@ __pycache__/
 hardware/esp32_school_rfid/rfid_config.h
 instance/*.db
 .pytest_cache/
+<<<<<<< HEAD
 react-frontend/node_modules/
 backend-app/app/static/react/
+=======
+>>>>>>> febc161c2a99df987ac25250d3739c2c711148b6

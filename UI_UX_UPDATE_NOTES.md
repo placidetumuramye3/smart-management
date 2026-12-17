@@ -1,6 +1,10 @@
 # UI/UX refresh notes
 
+<<<<<<< HEAD
 This update refreshes the shared Flask/Jinja layout in `backend-app/app/templates/base.html` while preserving the existing routes, role-based navigation, templates, and database models.
+=======
+This update refreshes the shared Flask/Jinja layout in `app/templates/base.html` while preserving the existing routes, role-based navigation, templates, and database models.
+>>>>>>> febc161c2a99df987ac25250d3739c2c711148b6
 
 ## Changes
 - Refined the visual system with neutral surfaces, stronger hierarchy, quieter borders, and consistent spacing.

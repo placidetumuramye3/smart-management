@@ -1,6 +1,10 @@
 # Meeting Panel Schema
 
+<<<<<<< HEAD
 The meeting schema is introduced by `backend-app/migrations/versions/v20261023_02_add_meeting_workflows.py`. The preceding `v20261023_01_expand_parent_school_meetings.py` migration adds assignment, attendance, notes, decision summary, and follow-up fields to the existing `appointment` table. Both upgrades are idempotently applied at application startup.
+=======
+The meeting schema is introduced by `migrations/versions/v20261023_02_add_meeting_workflows.py`. The preceding `v20261023_01_expand_parent_school_meetings.py` migration adds assignment, attendance, notes, decision summary, and follow-up fields to the existing `appointment` table. Both upgrades are idempotently applied at application startup.
+>>>>>>> febc161c2a99df987ac25250d3739c2c711148b6
 
 | Table | Purpose and key constraints |
 | --- | --- |
